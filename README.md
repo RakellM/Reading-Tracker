@@ -4,6 +4,7 @@ Extract my reading information from Skoob portal and then create a personal trac
 
 ## Project Structure
 
+```text
 Reading-Tracker/
 ├── data/
 │   ├── skoob_page_1.csv
@@ -14,6 +15,7 @@ Reading-Tracker/
 │   └── merge_skoob.py
 ├── obsidian-vault/
 └── .gitignore
+```
 
 ## 
 
