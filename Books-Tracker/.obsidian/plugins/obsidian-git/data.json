@@ -1,6 +1,6 @@
 {
-  "commitMessage": "vault backup: {{date}}",
-  "autoCommitMessage": "{{hostname}}-vault backup: {{date}}",
+  "commitMessage": "{{hostname}}-manual-vault backup: {{date}}",
+  "autoCommitMessage": "{{hostname}}-auto-vault backup: {{date}}",
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
   "autoSaveInterval": 0,
