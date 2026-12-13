@@ -246,25 +246,25 @@ zz_Images/*.csv
 
 
 # Ignore workspace/cache files (machine-specific)
-.obsidian/workspace.json
-.obsidian/workspace
-.obsidian/cache
-.obsidian/graph.json
-.obsidian/your-url.com/
-.obsidian/workspace-*.json
+Books/.obsidian/workspace.json
+Books/.obsidian/workspace
+Books/.obsidian/cache
+Books/.obsidian/graph.json
+Books/.obsidian/your-url.com/
+Books/.obsidian/workspace-*.json
 
 
 # But keep these (they contain your settings and plugins)
-!.obsidian/plugins/
-!.obsidian/app.json
-!.obsidian/appearance.json
-!.obsidian/hotkeys.json
-!.obsidian/core-plugins.json
-!.obsidian/community-plugins.json
+!Books/.obsidian/plugins/
+!Books/.obsidian/app.json
+!Books/.obsidian/appearance.json
+!Books/.obsidian/hotkeys.json
+!Books/.obsidian/core-plugins.json
+!Books/.obsidian/community-plugins.json
 
-/.obsidian/workspace.json
+/Books/.obsidian/workspace.json
 /workspace.json
 
-
+################################################################################
 
 

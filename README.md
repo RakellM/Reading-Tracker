@@ -9,11 +9,11 @@ Reading-Tracker/
 ├── data/
 │   ├── skoob_page_1.csv
 │   ├── skoob_page_2.csv
-│   └── ... (your other CSVs)
+│   └── ... (other CSVs)
 ├── scripts/ 
 |   ├── extract_skoob.py  # currently not working
-│   └── merge_skoob.py
-├── obsidian-vault/
+│   └── merge_skoob.py    # not in use
+├── Books/                # obsidian-vault
 └── .gitignore
 ```
 

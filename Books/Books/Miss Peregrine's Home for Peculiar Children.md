@@ -1,0 +1,28 @@
+---
+cover:
+author:
+  - "[[Authors/Ransom Riggs|Ransom Riggs]]"
+published:
+tags:
+rating:
+pages:
+lists:
+comment:
+series: Miss Peregrine's Home for Peculiar Children
+series_nbr: 1
+genre:
+ISBN:
+aliases:
+est_time:
+note_id: 20261213-123011
+language: EN
+finished:
+status:
+---
+
+# Miss Peregrine's Home for Peculiar Children
+
+## Reading Journey
+
+
+

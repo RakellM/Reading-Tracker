@@ -1,0 +1,19 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "author": "multitext",
+    "published": "date",
+    "rating": "number",
+    "lists": "multitext",
+    "dob": "date",
+    "dod": "date",
+    "date_created": "date",
+    "est_time": "text",
+    "series_nbr": "number",
+    "finished": "checkbox",
+    "dt_start": "date",
+    "dt_end": "date"
+  }
+}
