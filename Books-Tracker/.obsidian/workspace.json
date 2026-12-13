@@ -183,8 +183,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
@@ -248,8 +248,7 @@
               "title": "Outline"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       },
       {
         "id": "8f566fc533f321dc",
@@ -289,7 +288,7 @@
             }
           },
           {
-            "id": "a97d02370fb8da75",
+            "id": "0978b70ccdfc794f",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -318,7 +317,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8eb748d0666c9579",
+  "active": "439011b25f3839ad",
   "lastOpenFiles": [
     "zz_Templates/Daily_template.md",
     "zz_Templates/Book_Template.md",
