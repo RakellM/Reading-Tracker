@@ -1,3 +1,6 @@
+################################################################################
+# Python
+################################################################################
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -222,11 +225,46 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-
+################################################################################
+# VSCode
+################################################################################
 # data folder
 data/
 
-
 credentials.yaml
 .env
+
+################################################################################
+# Obsidian
+################################################################################
+zz_Images/*.pdf
+zz_Images/*.doc
+zz_Images/*.docx
+zz_Images/*.xls
+zz_Images/*.xlsx
+zz_Images/*.csv
+
+
+# Ignore workspace/cache files (machine-specific)
+.obsidian/workspace.json
+.obsidian/workspace
+.obsidian/cache
+.obsidian/graph.json
+.obsidian/your-url.com/
+.obsidian/workspace-*.json
+
+
+# But keep these (they contain your settings and plugins)
+!.obsidian/plugins/
+!.obsidian/app.json
+!.obsidian/appearance.json
+!.obsidian/hotkeys.json
+!.obsidian/core-plugins.json
+!.obsidian/community-plugins.json
+
+/.obsidian/workspace.json
+/workspace.json
+
+
+
 
