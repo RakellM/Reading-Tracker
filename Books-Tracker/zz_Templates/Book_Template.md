@@ -1,4 +1,5 @@
 ---
+icon: book
 cover:
 author:
 published:
