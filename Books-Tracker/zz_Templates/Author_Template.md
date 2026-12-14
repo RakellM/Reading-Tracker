@@ -10,7 +10,6 @@ pen_name:
 multiple_authors:
 ---
 <% await tp.file.move("/Authors/" + tp.file.title ) %>
-
 # List
 ```dataview
 TABLE WITHOUT ID
