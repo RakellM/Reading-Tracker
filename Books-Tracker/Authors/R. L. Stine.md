@@ -1,15 +1,15 @@
 ---
 icon: author
-dob:
+dob: 1943-10-08
 dod:
-pob:
-country:
-note_id: "20261214-202910"
+pob: Columbus, Ohio
+country: USA
+note_id: 20261214-203818
 aliases:
 pen_name: false
 multiple_authors: false
 ---
-<% await tp.file.move("/Authors/" + tp.file.title ) %>
+
 # List
 ```dataview
 TABLE WITHOUT ID
