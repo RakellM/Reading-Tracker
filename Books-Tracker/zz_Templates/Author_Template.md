@@ -6,8 +6,8 @@ pob:
 country:
 note_id: "{{date:YYYYMMDD}}-{{time:HHmmss}}"
 aliases:
-pen_name:
-multiple_authors:
+pen_name: false
+multiple_authors: false
 ---
 <% await tp.file.move("/Authors/" + tp.file.title ) %>
 # List
