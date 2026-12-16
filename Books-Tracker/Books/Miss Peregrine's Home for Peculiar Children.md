@@ -1,8 +1,10 @@
 ---
+icon: book
 cover:
 author:
   - "[[Authors/Ransom Riggs|Ransom Riggs]]"
 published:
+publisher:
 tags:
 rating:
 pages:
@@ -18,6 +20,8 @@ note_id: 20261213-123011
 language: EN
 finished:
 status:
+dt_start:
+dt_end:
 ---
 
 # Miss Peregrine's Home for Peculiar Children

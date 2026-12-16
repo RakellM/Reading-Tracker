@@ -20,6 +20,7 @@ finished:
 status:
 dt_start:
 dt_end:
+publisher:
 ---
 <% await tp.file.move("/Books/" + tp.file.title ) %>
 # {{title}}
