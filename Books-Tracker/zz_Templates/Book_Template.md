@@ -10,7 +10,6 @@ lists:
 comment:
 series:
 series_nbr:
-genre:
 ISBN:
 aliases:
 est_time:

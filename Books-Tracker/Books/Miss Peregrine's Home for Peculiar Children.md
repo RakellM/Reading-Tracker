@@ -12,7 +12,6 @@ lists:
 comment:
 series: Miss Peregrine's Home for Peculiar Children
 series_nbr: 1
-genre:
 ISBN:
 aliases:
 est_time:

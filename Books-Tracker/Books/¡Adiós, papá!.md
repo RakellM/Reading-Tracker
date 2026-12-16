@@ -12,7 +12,6 @@ lists:
 comment:
 series:
 series_nbr:
-genre:
 ISBN: "8497131274"
 aliases:
 est_time: 1h 36m

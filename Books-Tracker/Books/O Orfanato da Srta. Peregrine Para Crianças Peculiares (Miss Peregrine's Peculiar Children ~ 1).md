@@ -1,23 +1,22 @@
 ---
 icon: book
-cover:
+cover: "[[zz_Images/Ransom_Riggs-O_Orfanato_da_Srta_Peregrine_Para.jpg]]"
 author:
   - "[[Authors/Ransom Riggs|Ransom Riggs]]"
 published: 2012-08-14
 publisher: Leya
 tags:
+  - Fiction
+  - Fantasy
+  - Contemporary
+  - Romance
+  - Horror
 rating:
 pages: "336"
 lists:
 comment:
 series: Miss Peregrine's Peculiar Children
 series_nbr: 1
-genre:
-  - Fiction
-  -  Fantasy
-  - Contemporary
-  - Romance
-  - Horror
 ISBN: "9788544102848"
 aliases:
 est_time:
@@ -28,8 +27,10 @@ status:
 dt_start:
 dt_end:
 ---
-<% await tp.file.move("/Books/" + tp.file.title ) %>
+
 # O Orfanato da Srta. Peregrine Para Crianças Peculiares (Miss Peregrine's Peculiar Children ~ 1)
+
+
 
 ## Reading Journey
 
