@@ -1,4 +1,5 @@
-#!/usr/bin/env python3
+# %%
+# #!/usr/bin/env python3
 """Create one .md file per line of a .txt file."""
 
 import argparse
@@ -70,3 +71,10 @@ def main():
 if __name__ == "__main__":
     interactive_choice = input  # keep reference
     main()
+
+# %%
+# How to use it
+
+# python .\scripts\create_notes.py .\data\multi_book_list.txt .\Books-Tracker\
+
+# %%

@@ -1,3 +1,4 @@
+# %%
 #!/usr/bin/env python3
 """Copy a list of cover images, renaming them as {Author}-{Book}.{ext}.
 
@@ -109,15 +110,17 @@ if __name__ == "__main__":
 
 # %%
 
-How to use it
+# How to use it
 
-1. Pass paths directly on the command line:
-python copy_covers.py "C:\...\Covers" ^
-  "C:\...\Calibri_Main\Ransom Riggs\O Orfanato da Srta. Peregrine Para (106)\cover.jpg" ^
-  "C:\...\Calibri_Main\Laurentino Gomes\1889_ Como um imperador cansado, um (49)\cover.jpg"
+# 1. Pass paths directly on the command line:
+# python copy_covers.py "C:\...\Covers" ^
+#   "C:\...\Calibri_Main\Ransom Riggs\O Orfanato da Srta. Peregrine Para (106)\cover.jpg" ^
+#   "C:\...\Calibri_Main\Laurentino Gomes\1889_ Como um imperador cansado, um (49)\cover.jpg"
 
-2. Put the paths in a .txt file (one per line) and pass that
-python copy_covers.py "C:\...\Covers" paths.txt
+# 2. Put the paths in a .txt file (one per line) and pass that
+# python copy_covers.py "C:\...\Covers" paths.txt
 
-3. Interactive — just run it and paste paths:
-python copy_covers.py
+# 3. Interactive — just run it and paste paths:
+# python copy_covers.py
+
+# %%
