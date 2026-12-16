@@ -26,6 +26,8 @@ dt_end: 2003-06-01
 # ¡Adiós, papá!
 
 ## Reading Journey
-
+```dataviewjs
+await dv.view("zz_Scripts/reading-journey");
+```
 
 

@@ -26,6 +26,8 @@ dt_end:
 # Miss Peregrine's Home for Peculiar Children
 
 ## Reading Journey
-
+```dataviewjs
+await dv.view("zz_Scripts/reading-journey");
+```
 
 

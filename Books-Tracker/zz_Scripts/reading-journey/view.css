@@ -1,0 +1,116 @@
+/* Reading Journey timeline: a vertical line with one circle per dated entry.
+   Colors come from the active Obsidian theme, so it follows light and dark mode. */
+
+.rj {
+  margin: 0.5em 0 1em;
+}
+
+.rj-read + .rj-read {
+  margin-top: 1.75em;
+}
+
+.rj-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15em 0.9em;
+  margin-bottom: 0.75em;
+}
+
+.rj-read-no {
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.rj-range {
+  color: var(--text-normal);
+}
+
+.rj-length {
+  color: var(--text-faint);
+}
+
+.rj .rj-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rj .rj-step {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1em 0.8em;
+  margin: 0;
+  padding: 0 0 1.1em 1.9em;
+  line-height: 1.4;
+}
+
+.rj .rj-step:last-child {
+  padding-bottom: 0;
+}
+
+/* the circle */
+.rj .rj-step::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.3em;
+  width: 0.85em;
+  height: 0.85em;
+  box-sizing: border-box;
+  border: 2px solid var(--text-faint);
+  border-radius: 50%;
+  background: var(--background-primary);
+}
+
+/* the line down to the next circle */
+.rj .rj-step::after {
+  content: "";
+  position: absolute;
+  left: calc(0.425em - 1px);
+  top: 1.15em;
+  bottom: -0.3em;
+  width: 2px;
+  background: var(--background-modifier-border);
+}
+
+.rj .rj-step:last-child::after {
+  display: none;
+}
+
+/* start and finish are filled so they stand out from the reading entries */
+.rj .rj-started::before,
+.rj .rj-finished::before {
+  border-color: var(--interactive-accent);
+  background: var(--interactive-accent);
+}
+
+.rj-date {
+  color: var(--text-faint);
+}
+
+.rj-label {
+  color: var(--text-normal);
+}
+
+.rj-extra {
+  color: var(--text-muted);
+}
+
+/* optional progress bar (showBar: true) */
+.rj-bar {
+  flex-basis: 100%;
+  max-width: 14em;
+  height: 0.45em;
+  margin-top: 0.3em;
+  border-radius: 0.25em;
+  background: var(--background-modifier-border);
+  overflow: hidden;
+}
+
+.rj-bar-fill {
+  height: 100%;
+  background: var(--interactive-accent);
+}

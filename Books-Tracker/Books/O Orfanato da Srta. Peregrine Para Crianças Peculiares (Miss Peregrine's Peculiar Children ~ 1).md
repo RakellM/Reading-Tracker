@@ -34,6 +34,9 @@ dt_end:
 
 ## Reading Journey
 
+```dataviewjs
+await dv.view("zz_Scripts/reading-journey");
+```
 
 
 
