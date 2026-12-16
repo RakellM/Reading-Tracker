@@ -25,6 +25,8 @@ publisher:
 # {{title}}
 
 ## Reading Journey
-
+```dataviewjs
+await dv.view("zz_Scripts/reading-journey");
+```
 
 
