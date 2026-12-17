@@ -10,22 +10,22 @@ tags:
   - LatinAmerica
   - SouthAmerica
 rating:
-pages:
+pages: 368
 lists:
 comment:
-series:
-series_nbr:
-ISBN:
+series: História do Brasil
+series_nbr: 1
+ISBN: "9788525058003"
 aliases:
 est_time:
 note_id: 20261216-211144
-language:
+language: PT
 finished:
 status:
 dt_start:
 dt_end:
 ---
-<% await tp.file.move("/Books/" + tp.file.title ) %>
+
 # 1808; Como uma rainha louca, um príncipe medroso e uma corte corrupta enganaram Napoleão e mudaram a História de Portugal e do Brasil (História do Brasil ~ 1)
 
 ## Reading Journey
