@@ -17,6 +17,7 @@
     "dt_end": "date",
     "pen_name": "checkbox",
     "multiple_authors": "checkbox",
-    "genre": "multitext"
+    "genre": "multitext",
+    "pages": "number"
   }
 }

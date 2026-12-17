@@ -12,7 +12,7 @@ tags:
   - Romance
   - Horror
 rating:
-pages: "336"
+pages: 336
 lists:
 comment:
 series: Miss Peregrine's Peculiar Children

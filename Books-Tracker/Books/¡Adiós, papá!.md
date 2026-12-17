@@ -7,7 +7,7 @@ published: 1990-01-01
 publisher: Santillana
 tags:
 rating:
-pages: "48"
+pages: 48
 lists:
 comment:
 series:
