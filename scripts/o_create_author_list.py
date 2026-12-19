@@ -3,13 +3,16 @@
 # LIBRARY
 import os
 from pathlib import Path
+import csv
 
 # %%
 
-MAIN_FOLDER = os.path.join(os.path.expanduser("~"), "OneDrive", "Project_Code", "Reading-Tracker")
-NOTES_FOLDER = os.path.join(MAIN_FOLDER, "Books-Tracker", "Authors")
-OUTPUT_FOLDER = os.path.join(MAIN_FOLDER, "data", "lists")
+parameter_ = "Authors"
 
+MAIN_FOLDER = os.path.join(os.path.expanduser("~"), "OneDrive", "Project_Code", "Reading-Tracker")
+NOTES_FOLDER = os.path.join(MAIN_FOLDER, "Books-Tracker", parameter_)
+OUTPUT_FOLDER = os.path.join(MAIN_FOLDER, "data", "lists")
+OUTPUT_FILE = os.path.join(OUTPUT_FOLDER, f'list_{parameter_}.csv')
 
 # %%
 # Get all files from folder
@@ -113,3 +116,40 @@ for r in rows[:3]:
     print(r)
 
 # %%
+# ---------- COLUMNS ----------
+columns = []
+for r in rows:
+    for k in r:
+        if k not in columns:
+            columns.append(k)
+
+print(columns)
+
+# %%
+# ---------- WRITE CSV ----------
+with open(OUTPUT_FILE, "w", newline="", encoding="utf-8-sig") as f:
+    writer = csv.DictWriter(f, fieldnames=columns, extrasaction="ignore")
+    writer.writeheader()
+
+    for r in rows:
+        out = {}
+        for col in columns:
+            value = r.get(col, "")
+
+            # lists -> comma-separated string
+            if isinstance(value, list):
+                value = "; ".join(map(str, value))
+            # booleans -> "true"/"false"
+            elif isinstance(value, bool):
+                value = "true" if value else "false"
+
+            out[col] = value
+
+        writer.writerow(out)
+
+print(f"✅ Wrote {len(rows)} rows to {OUTPUT_FILE}")
+
+# %%
+
+
+
