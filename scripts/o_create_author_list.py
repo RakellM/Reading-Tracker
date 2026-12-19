@@ -20,84 +20,96 @@ for f in files:
 
 
 # %%
-sample = files[0]
-print(f"--- Reading: {sample.name} ---\n")
+# ---------- EXTRACT PROPERTY ----------
+def extract_properties(md_path):
+    """Read a markdown file and return its YAML frontmatter as a dict.
+    Returns None if the file has no valid frontmatter."""
+    lines = md_path.read_text(encoding="utf-8").splitlines()
 
-lines = sample.read_text(encoding="utf-8").splitlines()
+    if not lines or lines[0].strip() != "---":
+        return None
 
-# Walk the lines until we hit the closing ---
-in_frontmatter = False
-properties = {}
-last_key = None            # <- track the key we're filling
+    # Walk the lines until we hit the closing ---
+    in_frontmatter = False
+    properties = {}
+    last_key = None  
+    closed = False          # <- track the key we're filling
 
-for line in lines:
-    if line.strip() == "---":
+    for line in lines:
+        if line.strip() == "---":
+            if not in_frontmatter:
+                in_frontmatter = True
+                continue
+            else:
+                closed = True
+                break
+
         if not in_frontmatter:
-            in_frontmatter = True
             continue
-        else:
-            break
 
-    if not in_frontmatter:
-        continue
+        stripped = line.strip()
+        if not stripped:
+            continue
 
-    stripped = line.strip()
-    if not stripped:
-        continue
+        # --- Case 1: list item, e.g. "  - V. E. Schwab"
+        if stripped.startswith("- ") and last_key is not None:
+            item = stripped[2:].strip()
+            # strip quotes if present
+            if len(item) >= 2 and item[0] == item[-1] and item[0] in ("'", '"'):
+                item = item[1:-1]
 
-    # --- Case 1: list item, e.g. "  - V. E. Schwab"
-    if stripped.startswith("- ") and last_key is not None:
-        item = stripped[2:].strip()
-        # strip quotes if present
-        if len(item) >= 2 and item[0] == item[-1] and item[0] in ("'", '"'):
-            item = item[1:-1]
+            # promote the key to a list if it's currently empty
+            if properties[last_key] == "":
+                properties[last_key] = []
+            if isinstance(properties[last_key], list):
+                properties[last_key].append(item)
+            continue
 
-        # promote the key to a list if it's currently empty
-        if properties[last_key] == "":
-            properties[last_key] = []
-        if isinstance(properties[last_key], list):
-            properties[last_key].append(item)
-        continue
+        # --- Case 2: "key: value"
+        if ":" in line:
+            key, _, value = line.partition(":")
+            key = key.strip()
+            value = value.strip()
 
-    # --- Case 2: "key: value"
-    if ":" in line:
-        key, _, value = line.partition(":")
-        key = key.strip()
-        value = value.strip()
+            # cleanup quotes
+            if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+                value = value[1:-1]
 
-        # cleanup quotes
-        if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
-            value = value[1:-1]
+            # cleanup booleans
+            if value.lower() == "true":
+                value = True
+            elif value.lower() == "false":
+                value = False
 
-        # cleanup booleans
-        if value.lower() == "true":
-            value = True
-        elif value.lower() == "false":
-            value = False
+            properties[key] = value
+            last_key = key
 
-        properties[key] = value
-        last_key = key
+    if not closed:
+        return None
 
-print("--- Parsed properties ---")
-for k, v in properties.items():
-    print(f"{k!r:20s} -> {v!r}")
+    return properties        
 
 
 # %%
+# ---------- MAIN ----------
+rows = []
+skipped = []
 
+for md in files:
+    props = extract_properties(md)
+    if props is None:
+        skipped.append(md.name)
+        continue
+    props["file"] = md.name
+    rows.append(props)
 
+print(f"Parsed:  {len(rows)}")
+print(f"Skipped: {len(skipped)}")
+for name in skipped:
+    print(f"  - {name}")
 
-
-
-
-
-## READ AUTHORS
-
-note_path = os.path.join(NOTES_FOLDER, "A. G. Howard.md")
-
-with open(note_path, "r", encoding="utf-8") as file:
-    content = file.read()
-
-print(content)
+print("\n--- First 3 rows ---")
+for r in rows[:3]:
+    print(r)
 
 # %%
