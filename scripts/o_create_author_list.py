@@ -29,26 +29,33 @@ lines = sample.read_text(encoding="utf-8").splitlines()
 in_frontmatter = False
 properties = {}
 
-for i, line in enumerate(lines):
-    print(f"{i:3d} | {line!r}")          # debug: show every line with index
-
+for line in lines:
     if line.strip() == "---":
         if not in_frontmatter:
-            in_frontmatter = True       # opening fence
+            in_frontmatter = True
             continue
         else:
-            break                        # closing fence — stop
-        continue
+            break
 
-    if in_frontmatter:
-        # Each line should be "key: value"
-        if ":" in line:
-            key, _, value = line.partition(":")
-            key = key.strip()
-            value = value.strip()
-            properties[key] = value
+    if in_frontmatter and ":" in line:
+        key, _, value = line.partition(":")
+        key = key.strip()
+        value = value.strip()
 
-print("\n--- Parsed properties ---")
+        # --- cleanup rules ---
+        # 1. Strip matching surrounding quotes
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+            value = value[1:-1]
+
+        # 2. Convert true/false to real booleans
+        if value.lower() == "true":
+            value = True
+        elif value.lower() == "false":
+            value = False
+
+        properties[key] = value
+
+print("--- Cleaned properties ---")
 for k, v in properties.items():
     print(f"{k!r:20s} -> {v!r}")
 
