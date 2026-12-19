@@ -7,12 +7,18 @@ import csv
 
 # %%
 
-parameter_ = "Authors"
+# parameter_ = "Authors"
+parameter_ = "Books"
 
 MAIN_FOLDER = os.path.join(os.path.expanduser("~"), "OneDrive", "Project_Code", "Reading-Tracker")
-NOTES_FOLDER = os.path.join(MAIN_FOLDER, "Books-Tracker", parameter_)
+
+# NOTES_FOLDER = os.path.join(MAIN_FOLDER, "Books-Tracker", parameter_)
+NOTES_FOLDER = os.path.join(MAIN_FOLDER, "Books-Tracker")
+
 OUTPUT_FOLDER = os.path.join(MAIN_FOLDER, "data", "lists")
-OUTPUT_FILE = os.path.join(OUTPUT_FOLDER, f'list_{parameter_}.csv')
+
+# OUTPUT_FILE = os.path.join(OUTPUT_FOLDER, f'list_{parameter_}.csv')
+OUTPUT_FILE = os.path.join(OUTPUT_FOLDER, f'list_{parameter_}_unfilled.csv')
 
 # %%
 # Get all files from folder
