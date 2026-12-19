@@ -28,6 +28,7 @@ lines = sample.read_text(encoding="utf-8").splitlines()
 # Walk the lines until we hit the closing ---
 in_frontmatter = False
 properties = {}
+last_key = None            # <- track the key we're filling
 
 for line in lines:
     if line.strip() == "---":
@@ -37,25 +38,47 @@ for line in lines:
         else:
             break
 
-    if in_frontmatter and ":" in line:
+    if not in_frontmatter:
+        continue
+
+    stripped = line.strip()
+    if not stripped:
+        continue
+
+    # --- Case 1: list item, e.g. "  - V. E. Schwab"
+    if stripped.startswith("- ") and last_key is not None:
+        item = stripped[2:].strip()
+        # strip quotes if present
+        if len(item) >= 2 and item[0] == item[-1] and item[0] in ("'", '"'):
+            item = item[1:-1]
+
+        # promote the key to a list if it's currently empty
+        if properties[last_key] == "":
+            properties[last_key] = []
+        if isinstance(properties[last_key], list):
+            properties[last_key].append(item)
+        continue
+
+    # --- Case 2: "key: value"
+    if ":" in line:
         key, _, value = line.partition(":")
         key = key.strip()
         value = value.strip()
 
-        # --- cleanup rules ---
-        # 1. Strip matching surrounding quotes
+        # cleanup quotes
         if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
             value = value[1:-1]
 
-        # 2. Convert true/false to real booleans
+        # cleanup booleans
         if value.lower() == "true":
             value = True
         elif value.lower() == "false":
             value = False
 
         properties[key] = value
+        last_key = key
 
-print("--- Cleaned properties ---")
+print("--- Parsed properties ---")
 for k, v in properties.items():
     print(f"{k!r:20s} -> {v!r}")
 
