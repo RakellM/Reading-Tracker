@@ -11,6 +11,8 @@ Reading-Tracker/
 │   ├── skoob_page_2.csv
 │   └── ... (other CSVs)
 ├── scripts/ 
+|   ├── o1_create_author_list.py
+|   ├── o2_pupulate_books_properties.py
 |   ├── copy_covers.py
 |   ├── create_notes.py   # create multiple notes based on a txt file
 |   ├── extract_skoob.py  # currently not working
