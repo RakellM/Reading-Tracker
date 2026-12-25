@@ -3,8 +3,8 @@ icon: book
 cover: "[[zz_Images/Laurentino_Gomes-1808_Como_uma_rainha_louca_um_prin.jpg]]"
 author:
   - "[[Authors/Laurentino Gomes|Laurentino Gomes]]"
-published: 2014-08-26
-publisher: Globo Livros
+published: 2007-01-01
+publisher: Editora Planeta
 tags:
   - History
   - LatinAmerica
