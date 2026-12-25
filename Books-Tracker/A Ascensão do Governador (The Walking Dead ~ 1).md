@@ -1,7 +1,9 @@
 ---
 icon: book
-cover:
+cover: "[[zz_Images/Robert_Kirkman-A_Ascensao_do_Governador.jpg]]"
 author:
+  - "[[Robert Kirkman]]"
+  - "[[Jay Bonansinga"
 published:
 publisher:
 tags:
@@ -14,7 +16,7 @@ series_nbr:
 ISBN:
 aliases:
 est_time:
-note_id: "20261218-203136"
+note_id: 20261218-203136
 language:
 finished:
 status:
