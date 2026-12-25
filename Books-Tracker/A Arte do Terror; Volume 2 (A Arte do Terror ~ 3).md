@@ -11,10 +11,10 @@ lists:
 comment:
 series:
 series_nbr:
-ISBN:
+ISBN: "9781310851841"
 aliases:
 est_time:
-note_id: "20261218-203125"
+note_id: 20261218-203125
 language:
 finished:
 status:
