@@ -2,6 +2,13 @@
 icon: book
 cover:
 author:
+  - "[[Authors/Donnefar Skedar|Donnefar Skedar]]"
+  - "[[Authors/Faby Crystall|Faby Crystall]]"
+  - "[[Authors/Alejandro Nadie|Alejandro Nadie]]"
+  - "[[Authors/Ricardo de Lohem|Ricardo de Lohem]]"
+  - "[[Authors/Brian Agustín González|Brian Agustín González]]"
+  - "[[Authors/Carlos Henrique Fernandes Gomes|Carlos Henrique Fernandes Gomes]]"
+  - "[[Authors/Cláudio da Cruz|Cláudio da Cruz]]"
 published:
 publisher:
 tags:
