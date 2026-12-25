@@ -3,26 +3,34 @@ icon: book
 cover: "[[zz_Images/Rick_Riordan-A_Batalha_do_Labirinto.jpg]]"
 author:
   - "[[Authors/Rick Riordan|Rick Riordan]]"
-published:
-publisher:
+published: 2010-11-01
+publisher: Intrínseca
 tags:
+  - Action
+  - Adventure
+  - Epic
+  - Fantasy
+  - Fiction
+  - General
+  - Lengends
+  - Mithology
 rating:
-pages:
+pages: 392
 lists:
 comment:
-series:
-series_nbr:
-ISBN:
+series: Percy Jackson and the Olympians
+series_nbr: 4
+ISBN: "9788580570847"
 aliases:
 est_time:
 note_id: 20261218-203141
-language:
+language: PT
 finished:
 status:
 dt_start:
 dt_end:
 ---
-<% await tp.file.move("/Books/" + tp.file.title ) %>
+
 # A Batalha do Labirinto (Percy Jackson and the Olympians ~ 4)
 
 ## Reading Journey
