@@ -2,18 +2,21 @@
 icon: book
 cover: "[[zz_Images/Robert_Kirkman-A_Ascensao_do_Governador.jpg]]"
 author:
-  - "[[Robert Kirkman]]"
-  - "[[Jay Bonansinga"
-published:
-publisher:
+  - "[[Authors/Robert Kirkman]]"
+  - "[[Authors/Jay Bonansinga]]"
+published: 2012-02-02
+publisher: "9788501099549"
 tags:
+  - Fiction
+  - General
+  - Horror
 rating:
-pages:
+pages: 364
 lists:
 comment:
-series:
-series_nbr:
-ISBN:
+series: The Walking Dead
+series_nbr: 1
+ISBN: "9788501099549"
 aliases:
 est_time:
 note_id: 20261218-203136
@@ -23,7 +26,7 @@ status:
 dt_start:
 dt_end:
 ---
-<% await tp.file.move("/Books/" + tp.file.title ) %>
+
 # A Ascensão do Governador (The Walking Dead ~ 1)
 
 ## Reading Journey

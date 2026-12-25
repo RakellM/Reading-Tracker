@@ -1,7 +1,8 @@
 ---
 icon: book
-cover:
+cover: "[[zz_Images/Rick_Riordan-A_Batalha_do_Labirinto.jpg]]"
 author:
+  - "[[Authors/Rick Riordan|Rick Riordan]]"
 published:
 publisher:
 tags:
@@ -14,7 +15,7 @@ series_nbr:
 ISBN:
 aliases:
 est_time:
-note_id: "20261218-203141"
+note_id: 20261218-203141
 language:
 finished:
 status:
