@@ -2,20 +2,24 @@
 icon: book
 cover:
 author:
-published:
+  - "[[Authors/Lucinda Riley|Lucinda Riley]]"
+published: 2012-01-01
 publisher:
 tags:
+  - Romance
+  - Drama
+  - Fiction
 rating:
-pages:
+pages: 560
 lists:
 comment:
 series:
 series_nbr:
-ISBN:
+ISBN: "9788563219961"
 aliases:
-est_time:
-note_id: "20261219-102525"
-language:
+est_time: 18h 40m
+note_id: 20261219-102525
+language: PT
 finished:
 status:
 dt_start:
