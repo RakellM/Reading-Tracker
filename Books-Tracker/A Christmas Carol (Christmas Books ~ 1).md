@@ -1,20 +1,22 @@
 ---
 icon: book
-cover:
+cover: "[[zz_Images/Charles_Dickens-A_Christmas_Carol.jpg]]"
 author:
-published:
-publisher:
+  - "[[Authors/Charles Dickens|Charles Dickens]]"
+published: 2013-12-17
+publisher: Atria Books
 tags:
+  - Fiction
 rating:
-pages:
+pages: 184
 lists:
 comment:
-series:
-series_nbr:
-ISBN:
+series: Christmas Books
+series_nbr: 1
+ISBN: "9781789550603"
 aliases:
 est_time:
-note_id: "20261219-102532"
+note_id: 20261219-102532
 language:
 finished:
 status:

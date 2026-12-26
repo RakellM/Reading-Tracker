@@ -17,7 +17,7 @@ author:
   - "[[Authors/Ronaldo Costa]]"
   - "[[Authors/Crowvox]]"
 published: 2015-11-02
-publisher:
+publisher: Elemental Editoração
 tags:
   - Fiction
   - Horror

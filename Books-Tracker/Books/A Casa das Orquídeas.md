@@ -4,7 +4,7 @@ cover:
 author:
   - "[[Authors/Lucinda Riley|Lucinda Riley]]"
 published: 2012-01-01
-publisher:
+publisher: Novo Conceito
 tags:
   - Romance
   - Drama
@@ -25,7 +25,7 @@ status:
 dt_start:
 dt_end:
 ---
-<% await tp.file.move("/Books/" + tp.file.title ) %>
+
 # A Casa das Orquídeas
 
 ## Reading Journey

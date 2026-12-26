@@ -1,6 +1,6 @@
 ---
 icon: book
-cover:
+cover: "[[zz_Images/Willian_P_Young-A_Cabana.jpg]]"
 author:
   - "[[Authors/William P. Young|William Paul Young]]"
 published: 2007-05-01

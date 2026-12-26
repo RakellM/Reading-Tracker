@@ -1,0 +1,28 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - icon == "book"
+    order:
+      - file.name
+      - note_id
+      - author
+      - cover
+      - est_time
+      - ISBN
+      - pages
+      - published
+      - publisher
+      - series
+      - series_nbr
+      - tags
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      file.name: 263
+      note.note_id: 137
+      note.author: 154
+      note.cover: 117
+      note.series: 144

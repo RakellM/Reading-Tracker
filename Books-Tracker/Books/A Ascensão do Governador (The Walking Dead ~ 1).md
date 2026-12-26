@@ -5,7 +5,7 @@ author:
   - "[[Authors/Robert Kirkman]]"
   - "[[Authors/Jay Bonansinga]]"
 published: 2012-02-02
-publisher: "9788501099549"
+publisher: Record
 tags:
   - Fiction
   - General
