@@ -1,0 +1,15 @@
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - icon == "author"
+    order:
+      - file.name
+      - dob
+      - dod
+      - pob
+      - country
+      - pen_name
+      - multiple_authors
+      - aliases

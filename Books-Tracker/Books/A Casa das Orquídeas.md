@@ -1,6 +1,6 @@
 ---
 icon: book
-cover:
+cover: "[[zz_Images/Lucinda_Riley-A_Casa_das_Orquídeas.jpg]]"
 author:
   - "[[Authors/Lucinda Riley|Lucinda Riley]]"
 published: 2012-01-01

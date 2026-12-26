@@ -1,21 +1,25 @@
 ---
 icon: book
-cover:
+cover: "[[zz_Images/Cixin_Liu-A_Floresta_Sombria.jpg]]"
 author:
-published:
-publisher:
+  - "[[Authors/Cixin Liu]]"
+published: 2017-10-29
+publisher: Suma
 tags:
+  - Fiction
+  - ScienceFiction
+  - AlienContact
 rating:
-pages:
+pages: 472
 lists:
 comment:
-series:
-series_nbr:
-ISBN:
+series: Remembrance of Earth's Past
+series_nbr: 2
+ISBN: "9788556510501"
 aliases:
 est_time:
 note_id: 20261219-102613
-language:
+language: PT
 finished:
 status:
 dt_start:
