@@ -2,7 +2,7 @@
 icon: book
 cover:
 author:
-  - "[[Authors/Mercedes Castro|Mercedes Castro]]"
+  - "[[Mercedes Castro]]"
 published: 1990-01-01
 publisher: Santillana
 tags:
