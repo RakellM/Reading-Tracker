@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Rick_Riordan-A_Batalha_do_Labirinto.jpg]]"
 author:
-  - "[[Authors/Rick Riordan|Rick Riordan]]"
+  - "[[Rick Riordan]]"
 published: 2010-11-01
 publisher: Intrínseca
 tags:

@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Suzanne_Collins-A_Esperanca.jpg]]"
 author:
-  - "[[Authors/Suzanne Collins]]"
+  - "[[Suzanne Collins]]"
 published: 2010-08-24
 publisher: Rocco
 tags:

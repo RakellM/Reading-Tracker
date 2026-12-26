@@ -2,8 +2,8 @@
 icon: book
 cover: "[[zz_Images/Robert_Kirkman-A_Ascensao_do_Governador.jpg]]"
 author:
-  - "[[Authors/Robert Kirkman]]"
-  - "[[Authors/Jay Bonansinga]]"
+  - "[[Robert Kirkman]]"
+  - "[[Jay Bonansinga]]"
 published: 2012-02-02
 publisher: Record
 tags:

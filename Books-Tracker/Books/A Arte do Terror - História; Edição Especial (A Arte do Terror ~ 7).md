@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Donnefar_Skedar-A_Arte_do_Terror_Historia_Edicao.jpg]]"
 author:
-  - "[[Authors/Donnefar Skedar|Donnefar Skedar]]"
+  - "[[Donnefar Skedar]]"
 published: 2017-03-22
 publisher: Elemental Editoração
 tags:

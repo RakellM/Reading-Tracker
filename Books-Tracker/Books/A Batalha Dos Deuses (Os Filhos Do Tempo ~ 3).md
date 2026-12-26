@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Chaiene_Santos-A_Batalha_Dos_Deuses.jpg]]"
 author:
-  - "[[Authors/Chaiene Santos]]"
+  - "[[Chaiene Santos]]"
 published: 2014-12-13
 publisher: Kindle Edition
 tags:

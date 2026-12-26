@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Morgan_Rice-A_Ascensao_dos_Dragoes.jpg]]"
 author:
-  - "[[Authors/Morgan Rice]]"
+  - "[[Morgan Rice]]"
 published: 2015-12-22
 publisher: Kindle Edition
 tags:

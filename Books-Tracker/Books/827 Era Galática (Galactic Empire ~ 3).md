@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Isaac_Asimov-827_Era_Galatica.jpg]]"
 author:
-  - "[[Authors/Isaac Asimov|Isaac Asimov]]"
+  - "[[Isaac Asimov]]"
 published: 2016-02-21
 publisher: Hermus
 tags:

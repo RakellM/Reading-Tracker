@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Laurentino_Gomes-1808_Como_uma_rainha_louca_um_prin.jpg]]"
 author:
-  - "[[Authors/Laurentino Gomes|Laurentino Gomes]]"
+  - "[[Laurentino Gomes]]"
 published: 2007-01-01
 publisher: Editora Planeta
 tags:

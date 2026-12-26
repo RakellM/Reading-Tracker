@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Cixin_Liu-A_Floresta_Sombria.jpg]]"
 author:
-  - "[[Authors/Cixin Liu]]"
+  - "[[Cixin Liu]]"
 published: 2017-10-29
 publisher: Suma
 tags:

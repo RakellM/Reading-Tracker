@@ -2,7 +2,7 @@
 icon: book
 cover: "[[zz_Images/Laurentino_Gomes-1889_Como_um_imperador_cansado_um.jpg]]"
 author:
-  - "[[Authors/Laurentino Gomes|Laurentino Gomes]]"
+  - "[[Laurentino Gomes]]"
 published: 2013-07-22
 publisher: Globo Livros
 tags:
