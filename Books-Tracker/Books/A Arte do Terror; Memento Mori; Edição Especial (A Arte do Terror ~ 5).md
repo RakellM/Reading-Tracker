@@ -25,6 +25,10 @@ author:
 published: 2016-07-25
 publisher: Elemental Editoração
 tags:
+  - Fiction
+  - Horror
+  - SmallTales
+  - Special
 rating:
 pages: 91
 lists:

@@ -16,7 +16,7 @@ ISBN: "8497131274"
 aliases:
 est_time: 1h 36m
 note_id: 20261215-204518
-language: SP
+language: ES
 finished: true
 status:
 dt_start: 2003-03-01

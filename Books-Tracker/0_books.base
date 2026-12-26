@@ -16,6 +16,7 @@ views:
       - publisher
       - series
       - series_nbr
+      - language
       - tags
     sort:
       - property: file.name
@@ -26,3 +27,4 @@ views:
       note.author: 154
       note.cover: 117
       note.series: 144
+      note.tags: 332

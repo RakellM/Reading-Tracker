@@ -19,7 +19,7 @@ ISBN: "9788525055156"
 aliases:
 est_time:
 note_id: 20261216-211617
-language:
+language: PT
 finished:
 status:
 dt_start:

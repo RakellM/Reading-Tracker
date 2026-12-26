@@ -14,7 +14,7 @@ series_nbr:
 ISBN:
 aliases:
 est_time:
-note_id: "20261219-102647"
+note_id: 20261219-102647
 language:
 finished:
 status:

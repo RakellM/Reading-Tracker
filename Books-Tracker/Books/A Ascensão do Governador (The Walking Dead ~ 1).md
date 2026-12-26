@@ -20,7 +20,7 @@ ISBN: "9788501099549"
 aliases:
 est_time:
 note_id: 20261218-203136
-language:
+language: PT
 finished:
 status:
 dt_start:
